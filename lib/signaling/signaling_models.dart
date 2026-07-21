@@ -9,8 +9,8 @@ class SdpMessage {
   factory SdpMessage.fromJson(Map<String, dynamic> j) =>
       SdpMessage(type: j['type'] as String, sdp: j['sdp'] as String);
   @override
-  bool operator ==(Object o) =>
-      o is SdpMessage && o.type == type && o.sdp == sdp;
+  bool operator ==(Object other) =>
+      other is SdpMessage && other.type == type && other.sdp == sdp;
   @override
   int get hashCode => Object.hash(type, sdp);
 }
@@ -31,11 +31,11 @@ class IceCandidateMessage {
         sdpMLineIndex: j['sdpMLineIndex'] as int?,
       );
   @override
-  bool operator ==(Object o) =>
-      o is IceCandidateMessage &&
-      o.candidate == candidate &&
-      o.sdpMid == sdpMid &&
-      o.sdpMLineIndex == sdpMLineIndex;
+  bool operator ==(Object other) =>
+      other is IceCandidateMessage &&
+      other.candidate == candidate &&
+      other.sdpMid == sdpMid &&
+      other.sdpMLineIndex == sdpMLineIndex;
   @override
   int get hashCode => Object.hash(candidate, sdpMid, sdpMLineIndex);
 }

@@ -20,8 +20,8 @@ class PairingPayload {
   }
 
   @override
-  bool operator ==(Object o) =>
-      o is PairingPayload && o.roomId == roomId && o.secret == secret;
+  bool operator ==(Object other) =>
+      other is PairingPayload && other.roomId == roomId && other.secret == secret;
   @override
   int get hashCode => Object.hash(roomId, secret);
 }
