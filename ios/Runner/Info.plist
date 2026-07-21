@@ -46,6 +46,8 @@
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>Baby Monitor needs the camera to scan the crib camera's pairing QR code.</string>
+	<string>Baby Monitor needs the camera to scan the crib camera's pairing QR code and, on the crib phone, to stream video of the baby.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Baby Monitor needs the microphone to stream audio from the crib and for push-to-talk from the parent phone.</string>
 </dict>
 </plist>
